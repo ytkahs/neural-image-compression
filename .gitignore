@@ -1,0 +1,33 @@
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# Datasets & generated results
+data/
+results/*.json
+results/reconstructed/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+NIC_env/
+
+# Experiment tracking
+wandb/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.pytest_cache/

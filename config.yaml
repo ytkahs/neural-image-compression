@@ -1,0 +1,26 @@
+model:
+  name: bmshj2018_hyperprior
+  pretrained: true
+  # Quality 1-6 maps to lambda 0.0016-0.045
+  # Higher quality = higher bpp = better reconstruction
+  quality_levels: [1, 2, 3, 4, 5, 6]
+
+training:
+  # Used only when pretrained: false
+  epochs: 100
+  batch_size: 16
+  patch_size: 256
+  learning_rate: 1.0e-4
+  lambda_values: [0.0016, 0.0032, 0.0075, 0.015, 0.03, 0.045]
+  num_workers: 4
+  clip_max_norm: 1.0
+  checkpoint_dir: checkpoints/
+
+data:
+  train_dir: data/clic/train/
+  eval_dir: data/kodak/
+
+evaluation:
+  output_dir: results/
+  save_reconstructed: true
+  reconstructed_dir: results/reconstructed/
